@@ -27,4 +27,5 @@
     - [Prisma Testing](#)
 - [How to Deploy (Docker, ...)](#)
 - [Auth](#)
+    - [Express Auth](https://github.com/ClementBobin/Api/wiki/Express-Authentication)
 - [Extra Info](#)
