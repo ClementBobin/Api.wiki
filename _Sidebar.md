@@ -18,7 +18,7 @@
 - [Webhook](#)
     - [WebSocket Route for Express](https://github.com/ClementBobin/Api/wiki/WebSocket-Route-for-Express)
 - [Prisma](https://github.com/ClementBobin/Api/wiki/Prisma)
-- [Zod Schema](#)
+- [Zod Schema](https://github.com/ClementBobin/Api/wiki/Using-Zod-in-a-Node.js-API-Application)
 - [OpenAPI Doc](#)
 - [Testing](#)
     - [Schema](#)
