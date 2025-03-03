@@ -12,10 +12,10 @@
 ## Topics
 - [How to Start (Install)](#)
 - [EndPoint](#)
-    - [API Endpoints for Express](../API-Endpoints-for-Express.md)
+    - [API Endpoints for Express](https://github.com/ClementBobin/Api/wiki/API-Endpoints-for-Express.md)
 - [Logging File](#)
 - [Webhook](#)
-    - [WebSocket Route for Express](../WebSocket-Route-for-Express.md)
+    - [WebSocket Route for Express](https://github.com/ClementBobin/Api/wiki/WebSocket-Route-for-Express.md)
 - [Prisma](#)
 - [Prisma Seed](#)
 - [Zod Schema](#)
