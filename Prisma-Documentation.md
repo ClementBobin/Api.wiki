@@ -1,5 +1,3 @@
-# Prisma Documentation
-
 ## Prisma Schema
 
 Prisma schema is the central configuration file for your Prisma setup. It defines your data model, the database connection, and the Prisma Client generator.
