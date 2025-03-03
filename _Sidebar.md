@@ -17,7 +17,7 @@
     - [Logging Process in Express, NuxtJS and NextJS](https://github.com/ClementBobin/Api/wiki/Logging-Process-in-Express,-NuxtJS-and-NextJS)
 - [Webhook](#)
     - [WebSocket Route for Express](https://github.com/ClementBobin/Api/wiki/WebSocket-Route-for-Express)
-- [Prisma](#)
+- [Prisma](https://github.com/ClementBobin/Api/wiki/Prisma)
 - [Prisma Seed](#)
 - [Zod Schema](#)
 - [OpenAPI Doc](#)
